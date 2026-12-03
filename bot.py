@@ -7,7 +7,7 @@ from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 import yt_dlp
 
 # Yangi olgan tokeningizni shu yerga qo'ying
-TOKEN = os.getenv("9255678952:AAEHXgTrDPBijHEab2kNn4HcPT0TbP7JDrM")
+TOKEN = "9255678952:AAEHXgTrDPBijHEab2kNn4HcPT0TbP7JDrM"
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
